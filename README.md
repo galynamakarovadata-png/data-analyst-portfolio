@@ -1,2 +1,134 @@
-# data-analyst-portfolio
-Data Analytics Portfolio — SQL, Python, Power BI, Tableau
+# GALYNA | DATA ANALYST PORTFOLIO
+
+**Data Analytics | SQL | Python | Power BI | Tableau**
+
+Welcome to my Data Analytics Portfolio!  
+Here you can explore my analytical projects, dashboards and practical work with data.
+
+Запрошую до мого портфоліо Data Analyst!  
+Тут зібрані мої аналітичні проєкти, дашборди та практичні роботи з даними.
+
+---
+
+## 👩‍💻 ABOUT ME | ПРО МЕНЕ
+
+**EN**
+
+I am a Junior Data Analyst with a background in customer service, sales and design. I completed professional training in Data Analytics and developed practical skills in data processing, analysis and visualization.
+
+My approach to data analysis involves careful data validation, examining different metrics and comparing results before drawing conclusions.
+
+**UA**
+
+Я Junior Data Analyst із попереднім досвідом у продажах, роботі з клієнтами та дизайні. Завершила професійне навчання з Data Analytics і здобула практичні навички обробки, аналізу та візуалізації даних.
+
+У роботі з даними приділяю особливу увагу перевірці їхньої якості, аналізу взаємопов'язаних показників і зіставленню результатів перед формулюванням висновків.
+
+---
+
+## 🛠 TECHNICAL SKILLS | ТЕХНІЧНІ НАВИЧКИ
+
+- **SQL:** PostgreSQL, BigQuery, DBeaver
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **BI & Visualization:** Power BI, Tableau, Looker Studio
+- **Data Processing:** Google Sheets, Power Query
+- **Analytics:** Data Cleaning, Data Validation, EDA, KPI Analysis, Cohort Analysis, Business Metrics
+- **Product Analytics:** Amplitude (basic knowledge)
+---
+
+## 📊 PROJECTS | ПРОЄКТИ
+
+## Revenue Metrics | Revenue Growth, Churn & Customer Retention
+
+### Analytical Findings
+The dashboard reveals three interconnected trends:
+1. **Slowing customer acquisition:** after peaking at 43 new paid users in May, net paid user growth gradually declined and turned negative in November (–11).
+2. **Increase in Paid User Churn:** the number of users who stopped paying increased from 11 in April to 71 in November.
+3. **Declining customer value:** after reaching a peak of $206 in July, LTV fell to $126 in November.
+The negative MRR movement of $919 in November reflected the financial impact of these trends.
+**Tools:** Tableau
+
+### Аналітичні висновки
+Дивлячись на дашборд, можна виділити три взаємопов'язані тенденції:
+1. **Сповільнення залучення:** після піку в травні (+43 платні користувачі) чистий приріст поступово знижувався, а в листопаді став від'ємним (–11).
+2. **Зростання відтоку платних користувачів:** кількість користувачів, які припинили платити, зросла з 11 у квітні до 71 у листопаді.
+3. **Зниження цінності клієнтів:** LTV після липневого максимуму ($206) знизився до $126 у листопаді.
+Від'ємна зміна MRR на $919 у листопаді стала фінансовим результатом цих негативних тенденцій.
+
+<img width="1799" height="1011" alt="Dashboard 1 (2)" src="https://github.com/user-attachments/assets/ee93163d-bc2a-4e22-b949-3075a7f7764c" />
+**Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/project_17890772088170/Dashboard1)
+
+### Coffee Sales and Profit Dynamics
+### Key Analytical Findings
+Based on the analysis of two dashboards, five key trends were identified:
+1. **Geographical concentration of sales:** The United States significantly outperformed Ireland and the United Kingdom in order volume, sales, and profit. Meanwhile, sales in the UK remained minimal, indicating a substantial imbalance in the geographical distribution of the business.
+2. **Differences in product profitability:** Liberica and Excelsa showed the highest profit figures among the coffee varieties analyzed. For example, in the US light-roast category, their profits reached $438.06 and $429.77, respectively. Robusta generated lower profits despite comparable order volumes.
+3. **Low repeat purchase frequency:** Even among the most active customers, the number of repeat orders was limited. Most customers in the top five made only 1–2 purchases over the four-year period.
+4. **Sales stagnation:** Despite significant monthly fluctuations, the 12-month moving average remained around $1,000 throughout 2019–2022. This indicates no substantial sales growth during the period analyzed.
+5. **Declining financial performance in late 2022:** Quarterly profit fell from its peak of $434.98 at the end of 2021 to $114.43 in the final quarter of 2022. ARPPU also declined from $57.73 in 2019 to approximately $40 by the end of 2022.
+**Overall conclusion:** Over the four-year period, the business showed no substantial sales growth, had a high geographical concentration of sales, and demonstrated low repeat purchase frequency. The most concerning trend was the decline in profit towards the end of 2022, which requires further investigation to identify the underlying causes.
+
+### Аналітичні висновки
+На основі аналізу двох дашбордів можна виділити п'ять основних тенденцій:
+1. **Географічна концентрація продажів:** США суттєво випереджають Ірландію та Велику Британію за кількістю замовлень, обсягом продажів і прибутком. Водночас продажі у Великій Британії залишаються мінімальними, що свідчить про значну нерівномірність географічної структури бізнесу.
+2. **Відмінності у прибутковості асортименту:** сорти Liberica та Excelsa демонструють найвищі показники прибутку серед представлених сортів. Наприклад, у США за світлого обсмажування прибуток становить $438.06 та $429.77 відповідно. Robusta має нижчі показники прибутку попри порівнянні обсяги замовлень.
+3. **Низька частота повторних покупок:** навіть серед найактивніших клієнтів кількість повторних замовлень невелика. Більшість клієнтів із топ-5 здійснили лише 1–2 покупки за чотири роки.
+4. **Стагнація продажів:** попри значні щомісячні коливання, 12-місячне ковзне середнє продажів протягом 2019–2022 років залишалося приблизно на рівні $1,000. Це свідчить про відсутність помітного зростання продажів у досліджуваний період.
+5. **Зниження фінансових показників наприкінці 2022 року:** квартальний прибуток знизився з пікового значення $434.98 наприкінці 2021 року до $114.43 в останньому кварталі 2022 року. Одночасно ARPPU знизився з $57.73 у 2019 році до приблизно $40 наприкінці 2022 року.
+**Загальний висновок:** протягом чотирьох років бізнес не демонстрував помітного зростання продажів, мав високу географічну концентрацію та низьку частоту повторних покупок. Найбільш тривожна тенденція — зниження прибутку наприкінці 2022 року, яке потребує додаткового дослідження причин.
+
+<img width="1607" height="897" alt="Zrzut ekranu 2026-10-30 002705" src="https://github.com/user-attachments/assets/405d5b83-2048-4416-8884-81409c099120" />
+<img width="1602" height="923" alt="Zrzut ekranu 2026-10-30 002756" src="https://github.com/user-attachments/assets/2cb3f422-7d30-4474-9ee1-433a84a2647f" />
+
+**Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/BookCoffee_17933151342870/Dashboard2)
+
+### HR Workforce & Salary Analysis
+### Key Analytical Findings
+The analysis of 156 active employees revealed five key trends in workforce structure and compensation:
+1. **Payroll structure and salary distribution:** The total monthly payroll amounts to UAH 7.92 million. The average salary (UAH 51.45K) is approximately 14% higher than the median (UAH 45K), indicating that a relatively small number of higher-paid employees raise the overall average.
+2. **Concentration of payroll across departments:** IT accounts for the largest share of payroll, at UAH 2.00 million, followed by Legal (UAH 1.20 million) and HR (UAH 1.18 million). The highest-paid positions are Finance Manager (UAH 79K), Software Engineer (UAH 74K), and Legal Counsel (UAH 69K). Notably, Finance has one of the highest-paid individual positions but ranks only sixth in total departmental payroll, suggesting a smaller team with relatively highly paid specialists.
+3. **Salary and length of service:** The analysis does not show a clear relationship between tenure and salary. Employees with 1–2 years of service and those with 9–11 years receive salaries within a broadly similar range of UAH 30K–80K. One notable outlier is a salary of approximately UAH 150K for an employee with around 6.5 years of service. This indicates that length of service alone does not explain salary differences.
+4. **Geographical distribution of high-paid positions:** Odesa has the highest average salary (UAH 64.44K), ahead of Kyiv (UAH 53.61K) and remote employees (UAH 53.26K). However, this is primarily associated with the concentration of highly paid technical positions in the Odesa hub, particularly Software Engineers. It does not necessarily mean that salaries are higher simply because of the location. In Lviv and Dnipro, lower average salaries (UAH 43.85K and UAH 42.05K, respectively) reflect a different workforce composition, with a greater concentration of administrative, QA, and operational support roles.
+5. **Employee tenure:** The average tenure of active employees is 5.5 years, indicating that the company has a workforce with substantial experience and relatively long service.
+
+**Overall conclusion:** The company's compensation structure is influenced primarily by job specialization and workforce composition across departments and locations. The concentration of highly paid technical roles explains Odesa's higher average salary, while the absence of a clear relationship between tenure and salary suggests that length of service is not the main factor behind compensation differences. The analysis also highlights the importance of examining workforce composition when comparing average salaries across locations.
+
+### Аналітичні висновки
+Аналіз 156 активних співробітників дозволяє виділити п'ять основних тенденцій у кадровій структурі та системі оплати праці:
+1. **Структура фонду оплати праці та розподіл зарплат:** Загальний місячний фонд оплати праці становить 7,92 млн грн. Середня зарплата (51,45 тис. грн) приблизно на 14% перевищує медіанну (45 тис. грн). Це свідчить про те, що відносно невелика група високооплачуваних працівників підвищує загальний середній показник.
+2. **Концентрація фонду оплати праці за департаментами:** Найбільша частка витрат припадає на IT — 2,00 млн грн, далі йдуть Legal (1,20 млн грн) та HR (1,18 млн грн). Найвищі зарплати зафіксовані на посадах Finance Manager (79 тис. грн), Software Engineer (74 тис. грн) та Legal Counsel (69 тис. грн). Примітно, що Finance має одну з найоплачуваніших посад, але посідає лише шосте місце за загальним фондом оплати праці. Це може свідчити про невелику чисельність департаменту з відносно високою оплатою праці окремих фахівців.
+3. **Зв'язок між зарплатою та стажем:** На графіку не простежується чіткої залежності рівня зарплати від тривалості роботи в компанії. Працівники зі стажем 1–2 роки та 9–11 років отримують зарплати переважно в подібному діапазоні — 30–80 тис. грн. Водночас помітний окремий викид: зарплата близько 150 тис. грн у працівника зі стажем приблизно 6,5 років. Отже, сам по собі стаж не пояснює відмінностей в оплаті праці.
+4. **Географічна концентрація високооплачуваних посад:** В Одесі зафіксована найвища середня зарплата — 64,44 тис. грн, що перевищує показники Києва (53,61 тис. грн) та віддалених працівників (53,26 тис. грн). Однак це пояснюється насамперед концентрацією в одеському хабі високооплачуваних технічних посад, зокрема Software Engineers. Тобто вища середня зарплата не обов'язково зумовлена самою локацією, а відображає структуру зайнятості в цьому хабі. Натомість у Львові та Дніпрі середні зарплати нижчі — 43,85 тис. грн та 42,05 тис. грн відповідно. Це пов'язано з іншою структурою посад: більшою представленістю адміністративних, QA та операційних функцій.
+5. **Тривалість роботи в компанії:** Середній стаж активних співробітників становить 5,5 років. Це свідчить про наявність у компанії досвідченої команди зі значною тривалістю роботи.
+
+**Загальний висновок:** На структуру оплати праці компанії найбільше впливають спеціалізація працівників і склад команд у різних департаментах та локаціях. Вища середня зарплата в Одесі пояснюється концентрацією високооплачуваних технічних посад, а не обов'язково вищим рівнем оплати праці через саму локацію. Відсутність чіткої залежності між стажем і зарплатою також свідчить, що тривалість роботи в компанії не є головним чинником формування компенсації.
+<img width="1799" height="1011" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c030241e-f9b6-4ee1-8529-6f63f92d9933" />
+**Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/HRWorkforceSalaryAnalysis/Dashboard1)
+
+### 4. University Admissions Analysis (2015–2026)
+
+**Python | Pandas | Data Analysis | Data Visualization**
+
+An analytical study of Ukrainian higher education admissions based on an open government dataset.
+
+Аналітичне дослідження зарахувань до закладів вищої освіти України на основі відкритих державних даних.
+
+---
+
+## 📈 DASHBOARDS | ІНТЕРАКТИВНІ ДАШБОРДИ
+
+- [Revenue & User Analytics Dashboard — Tableau](https://public.tableau.com/views/Book2_17831017133460/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- [Electronics Sales Dashboard — Looker Studio](https://datastudio.google.com/reporting/f1eaa54b-1e0f-45ba-9e9d-4dcc13ad6d4b)
+
+---
+
+## 📚 ANALYTICAL PUBLICATIONS | АНАЛІТИЧНІ ПУБЛІКАЦІЇ
+
+- University Admissions in Ukraine: Trends and Structure, 2015–2026 — *Observer*
+
+---
+
+## 📬 CONTACT | КОНТАКТИ
+
+**LinkedIn:** [Add your LinkedIn profile]  
+**Email:** [Add your professional email]
