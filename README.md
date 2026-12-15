@@ -105,30 +105,40 @@ The analysis of 156 active employees revealed five key trends in workforce struc
 <img width="1799" height="1011" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c030241e-f9b6-4ee1-8529-6f63f92d9933" />
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/HRWorkforceSalaryAnalysis/Dashboard1)
 
-### 4. University Admissions Analysis (2015–2026)
+### 4. University Admissions in Ukraine: Trends and Structure (2015–2026)
 
-**Python | Pandas | Data Analysis | Data Visualization**
+**Python | Pandas | Data Analysis | Data Visualization | Jupyter Notebook**
 
-An analytical study of Ukrainian higher education admissions based on an open government dataset.
+An analytical study of enrollment trends and structural changes in Ukrainian higher education institutions from 2015 to 2026, based on open government data.
 
-Аналітичне дослідження зарахувань до закладів вищої освіти України на основі відкритих державних даних.
+#### Key Findings
 
----
+1. **Enrollment Decline Outpaces Institutional Reduction:** Total admissions decreased by 10.16%, while the number of institutions fell by 3.70%. Average enrollment per institution declined by 6.71%, from 441 to 411 students, intensifying competition for applicants.
+2. **Growing Dependence on Contract-Based Education:** Budget-funded admissions decreased by 31.45%, with their share falling from 43.6% to 33.2%. Contract-based admissions increased by 6.28%, accounting for 66.8% of total admissions in 2026.
+3. **Shift in Study Formats:** Part-time admissions declined by 38.02% and evening admissions by 50.43%, while full-time admissions increased by 2.54%, reaching 78.5% of total enrollment. Distance-learning students are formally classified as full-time students.
+4. **Geographical Redistribution Amid War and Forced Migration:** The full-scale war reshaped the geography of admissions, with sharp declines in frontline and eastern regions. Kharkiv region admissions fell from 61,307 to 43,689, while western regions gained importance as educational destinations for internally displaced applicants. Lviv region reached 49,523 admissions, ranking second nationally after Kyiv, while Ternopil region recorded the highest average enrollment per institution, at approximately 608 students. Emigration of young people also contributed to the overall decline in enrollment.
+5. **Changing Specialty Preferences:** Admissions to Law and Accounting and Taxation declined by 55.3% and 50.2%, respectively. Meanwhile, substantial growth was observed in Psychology (+232.6%), Computer Science (+173.7%), Management (+109.5%), Nursing (+65.1%), Electrical Power Engineering (+22.5%), and Construction (+21.2%).
 
-## 📈 DASHBOARDS | ІНТЕРАКТИВНІ ДАШБОРДИ
+**[View Project on GitHub](https://github.com/galynamakarovadata-png/ukraine-actual-admissions-structure-2015-2026)**
 
-- [Revenue & User Analytics Dashboard — Tableau](https://public.tableau.com/views/Book2_17831017133460/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-- [Electronics Sales Dashboard — Looker Studio](https://datastudio.google.com/reporting/f1eaa54b-1e0f-45ba-9e9d-4dcc13ad6d4b)
+**Data Source:** [data.gov.ua](https://data.gov.ua/)
 
----
 
-## 📚 ANALYTICAL PUBLICATIONS | АНАЛІТИЧНІ ПУБЛІКАЦІЇ
+### University Admissions in Ukraine: Trends and Structure (2015–2026)
+**Python | Pandas | Аналіз даних | Візуалізація даних | Jupyter Notebook**
+Аналітичне дослідження тенденцій зарахування та структурних змін у закладах вищої освіти України у 2015–2026 роках на основі відкритих державних даних.
+## Ключові результати
+1. **Скорочення вступу випереджає скорочення закладів:** Загальна кількість зарахованих зменшилася на 10,16%, тоді як кількість закладів — на 3,70%. Середній набір на один заклад скоротився на 6,71% — з 441 до 411 студентів, що посилює конкуренцію за вступників.
+2. **Зростання залежності від контрактного навчання:** Кількість бюджетних зарахувань зменшилася на 31,45%, а їхня частка впала з 43,6% до 33,2%. Контрактний набір зріс на 6,28% і у 2026 році становив 66,8% від загальної кількості зарахувань.
+3. **Зміна форм навчання:** Зарахування на заочну форму скоротилися на 38,02%, на вечірню — на 50,43%, тоді як денна форма зросла на 2,54% і охоплювала 78,5% вступників. Студенти дистанційного навчання формально зараховуються на денну форму.
+4. **Географічний перерозподіл вступу в умовах війни та вимушеної міграції:** Повномасштабна війна змінила географію вступу: у прифронтових та східних регіонах відбулося значне скорочення зарахувань. У Харківській області їхня кількість зменшилася з 61 307 до 43 689, тоді як західні області посилили свою роль як освітні центри для внутрішньо переміщених вступників. Львівська область досягла 49 523 зарахувань і посіла друге місце після Києва. Тернопільська область стала лідером за середньою кількістю студентів на один заклад — близько 608. Масовий виїзд молоді за кордон також вплинув на загальне скорочення набору.
+5. **Зміна популярності спеціальностей:** Зарахування на «Право» та «Облік і оподаткування» скоротилися на 55,3% і 50,2% відповідно. Водночас значне зростання продемонстрували «Психологія» (+232,6%), «Комп'ютерні науки» (+173,7%), «Менеджмент» (+109,5%), «Медсестринство» (+65,1%), «Електроенергетика» (+22,5%) та «Будівництво» (+21,2%).
 
-- University Admissions in Ukraine: Trends and Structure, 2015–2026 — *Observer*
+**[Переглянути проєкт на GitHub](https://github.com/galynamakarovadata-png/ukraine-actual-admissions-structure-2015-2026)**
 
----
+**Джерело даних:** [data.gov.ua](https://data.gov.ua/)
 
 ## 📬 CONTACT | КОНТАКТИ
 
-**LinkedIn:** [Add your LinkedIn profile]  
-**Email:** [Add your professional email]
+**LinkedIn:** [Galyna Makarova](https://www.linkedin.com/in/galyna-makarova/)  
+**Email:** [galyna.makarova.data@gmail.com](mailto:galyna.makarova.data@gmail.com)
