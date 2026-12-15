@@ -105,7 +105,7 @@ The analysis of 156 active employees revealed five key trends in workforce struc
 <img width="1799" height="1011" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c030241e-f9b6-4ee1-8529-6f63f92d9933" />
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/HRWorkforceSalaryAnalysis/Dashboard1)
 
-### 4. University Admissions in Ukraine: Trends and Structure (2015–2026)
+### University Admissions in Ukraine: Trends and Structure (2015–2026)
 
 **Python | Pandas | Data Analysis | Data Visualization | Jupyter Notebook**
 
@@ -120,11 +120,10 @@ An analytical study of enrollment trends and structural changes in Ukrainian hig
 5. **Changing Specialty Preferences:** Admissions to Law and Accounting and Taxation declined by 55.3% and 50.2%, respectively. Meanwhile, substantial growth was observed in Psychology (+232.6%), Computer Science (+173.7%), Management (+109.5%), Nursing (+65.1%), Electrical Power Engineering (+22.5%), and Construction (+21.2%).
 
 **[View Project on GitHub](https://github.com/galynamakarovadata-png/ukraine-actual-admissions-structure-2015-2026)**
-
+**Published Article:** [Read on Observer.in.ua](https://observer.in.ua)
 **Data Source:** [data.gov.ua](https://data.gov.ua/)
 
-
-### University Admissions in Ukraine: Trends and Structure (2015–2026)
+### Динаміка та структура зарахувань до закладів вищої освіти України у 2015–2026 роках
 **Python | Pandas | Аналіз даних | Візуалізація даних | Jupyter Notebook**
 Аналітичне дослідження тенденцій зарахування та структурних змін у закладах вищої освіти України у 2015–2026 роках на основі відкритих державних даних.
 ## Ключові результати
@@ -135,13 +134,14 @@ An analytical study of enrollment trends and structural changes in Ukrainian hig
 5. **Зміна популярності спеціальностей:** Зарахування на «Право» та «Облік і оподаткування» скоротилися на 55,3% і 50,2% відповідно. Водночас значне зростання продемонстрували «Психологія» (+232,6%), «Комп'ютерні науки» (+173,7%), «Менеджмент» (+109,5%), «Медсестринство» (+65,1%), «Електроенергетика» (+22,5%) та «Будівництво» (+21,2%).
 
 **[Переглянути проєкт на GitHub](https://github.com/galynamakarovadata-png/ukraine-actual-admissions-structure-2015-2026)**
-
+**Опублікована стаття:** [Читати на Observer.in.ua](https://observer.in.ua)
 **Джерело даних:** [data.gov.ua](https://data.gov.ua/)
 
+**EDUCATION & CERTIFICATION | ОСВІТА ТА СЕРТИФІКАТИ**
+
+IT School GoIT — Data Analytics Course (22.09.2026 | Unique ID: 47977 | Total: 348 hours)
+
 <img width="1267" height="872" alt="Zrzut ekranu 2026-12-15 113040" src="https://github.com/user-attachments/assets/fbf9a995-9f3b-4a5d-b9aa-c97a6d480580" /> <img width="1262" height="870" alt="Zrzut ekranu 2026-12-15 113118" src="https://github.com/user-attachments/assets/ba9a652f-715d-43a1-9723-2e51e9bcd5ab" /> <img width="1262" height="867" alt="Zrzut ekranu 2026-12-15 113150" src="https://github.com/user-attachments/assets/1135b725-8e5f-410c-a5da-5f67e74804af" />
-
-
-
 
 ## 📬 CONTACT | КОНТАКТИ
 
