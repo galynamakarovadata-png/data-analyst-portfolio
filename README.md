@@ -138,6 +138,11 @@ An analytical study of enrollment trends and structural changes in Ukrainian hig
 
 **Джерело даних:** [data.gov.ua](https://data.gov.ua/)
 
+<img width="1267" height="872" alt="Zrzut ekranu 2026-12-15 113040" src="https://github.com/user-attachments/assets/fbf9a995-9f3b-4a5d-b9aa-c97a6d480580" /> <img width="1262" height="870" alt="Zrzut ekranu 2026-12-15 113118" src="https://github.com/user-attachments/assets/ba9a652f-715d-43a1-9723-2e51e9bcd5ab" /> <img width="1262" height="867" alt="Zrzut ekranu 2026-12-15 113150" src="https://github.com/user-attachments/assets/1135b725-8e5f-410c-a5da-5f67e74804af" />
+
+
+
+
 ## 📬 CONTACT | КОНТАКТИ
 
 **LinkedIn:** [Galyna Makarova](https://www.linkedin.com/in/galyna-makarova/)  
