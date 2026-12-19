@@ -39,7 +39,10 @@ My approach to data analysis involves careful data validation, examining differe
 ## 📊 PROJECTS | ПРОЄКТИ
 
 ## Revenue Metrics | Revenue Growth, Churn & Customer Retention
+
 <img width="1799" height="1011" alt="Dashboard 1 (2)" src="https://github.com/user-attachments/assets/ee93163d-bc2a-4e22-b949-3075a7f7764c" />
+
+
 ### Analytical Findings
 The dashboard reveals three interconnected trends:
 1. **Slowing customer acquisition:** after peaking at 43 new paid users in May, net paid user growth gradually declined and turned negative in November (–11).
