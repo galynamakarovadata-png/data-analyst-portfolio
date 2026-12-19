@@ -39,7 +39,7 @@ My approach to data analysis involves careful data validation, examining differe
 ## 📊 PROJECTS | ПРОЄКТИ
 
 ## Revenue Metrics | Revenue Growth, Churn & Customer Retention
-
+<img width="1799" height="1011" alt="Dashboard 1 (2)" src="https://github.com/user-attachments/assets/ee93163d-bc2a-4e22-b949-3075a7f7764c" />
 ### Analytical Findings
 The dashboard reveals three interconnected trends:
 1. **Slowing customer acquisition:** after peaking at 43 new paid users in May, net paid user growth gradually declined and turned negative in November (–11).
@@ -55,10 +55,13 @@ The negative MRR movement of $919 in November reflected the financial impact of 
 3. **Зниження цінності клієнтів:** LTV після липневого максимуму ($206) знизився до $126 у листопаді.
 Від'ємна зміна MRR на $919 у листопаді стала фінансовим результатом цих негативних тенденцій.
 
-<img width="1799" height="1011" alt="Dashboard 1 (2)" src="https://github.com/user-attachments/assets/ee93163d-bc2a-4e22-b949-3075a7f7764c" />
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/project_17890772088170/Dashboard1)
 
 ### Coffee Sales and Profit Dynamics
+
+<img width="1607" height="897" alt="Zrzut ekranu 2026-10-30 002705" src="https://github.com/user-attachments/assets/405d5b83-2048-4416-8884-81409c099120" />
+<img width="1602" height="923" alt="Zrzut ekranu 2026-10-30 002756" src="https://github.com/user-attachments/assets/2cb3f422-7d30-4474-9ee1-433a84a2647f" />
+
 ### Key Analytical Findings
 Based on the analysis of two dashboards, five key trends were identified:
 1. **Geographical concentration of sales:** The United States significantly outperformed Ireland and the United Kingdom in order volume, sales, and profit. Meanwhile, sales in the UK remained minimal, indicating a substantial imbalance in the geographical distribution of the business.
@@ -77,12 +80,12 @@ Based on the analysis of two dashboards, five key trends were identified:
 5. **Зниження фінансових показників наприкінці 2022 року:** квартальний прибуток знизився з пікового значення $434.98 наприкінці 2021 року до $114.43 в останньому кварталі 2022 року. Одночасно ARPPU знизився з $57.73 у 2019 році до приблизно $40 наприкінці 2022 року.
 **Загальний висновок:** протягом чотирьох років бізнес не демонстрував помітного зростання продажів, мав високу географічну концентрацію та низьку частоту повторних покупок. Найбільш тривожна тенденція — зниження прибутку наприкінці 2022 року, яке потребує додаткового дослідження причин.
 
-<img width="1607" height="897" alt="Zrzut ekranu 2026-10-30 002705" src="https://github.com/user-attachments/assets/405d5b83-2048-4416-8884-81409c099120" />
-<img width="1602" height="923" alt="Zrzut ekranu 2026-10-30 002756" src="https://github.com/user-attachments/assets/2cb3f422-7d30-4474-9ee1-433a84a2647f" />
-
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/BookCoffee_17933151342870/Dashboard2)
 
 ### Commercial Analytics
+
+<img width="1603" height="857" alt="Zrzut ekranu 2026-12-19 151835" src="https://github.com/user-attachments/assets/731f2ab2-c82d-42b8-be91-bf5c7662841a" /> 
+
 ### Key Analytical Findings
 Based on the sales data analysis (total annual revenue of $1,736,560), five key trends can be identified:
 1. **Sales Dynamics by Category and Month:** Overall revenue shows a wave-like pattern without sharp seasonal drops, ranging from $130,740 in April to peaks of $156,300 in January and $155,100 in September. Category 2 consistently generates the majority of revenue throughout the year (from $66,720 in October to $93,930 in January), while Category 1 demonstrates steadier performance between $62,370 and $73,060 per month. October was the only month where Category 1 ($68,100) outperformed Category 2 ($66,720).
@@ -102,10 +105,12 @@ Based on the sales data analysis (total annual revenue of $1,736,560), five key 
 4. **Цінове позиціонування категорій:** Category 2 (Product C та Product D) має більш ніж удвічі вищу середню ціну продажу — $35.02 за одиницю, тоді як Category 1 (Product A та Product B) працює в масовому ціновому сегменті із середньою ціною $15.00.
 5. **Активність покупців за днями тижня:** попит розподілений рівномірно протягом тижня (від 10 844 до 11 790 од. на день), але пікові значення припадають на будні: середу (11 790 од.), п'ятницю (11 668 од.) та понеділок (11 646 од.). У вихідні дні активність знижується — неділя (10 998 од.) та субота (10 844 од.).
 **Загальний висновок та рекомендації:** бізнес-модель компанії спирається на баланс двох різних за роллю категорій. Category 2 є головним генератором грошової виручки завдяки високій середній ціні ($35.02), тоді як Category 1 забезпечує основний потік транзакцій та обсяг продажів у штуках завдяки доступній ціні ($15.00). Для подальшого зростання варто підтримувати безперебійну наявність товарів Category 2 перед піковими місяцями (січень, вересень) та в п'ятницю, контролювати складські залишки масових Product A і B у будні дні, а також стимулювати попит у вихідні (суботу й неділю) за допомогою спеціальних пропозицій для постійних клієнтів.
-
-<img width="1603" height="857" alt="Zrzut ekranu 2026-12-19 151835" src="https://github.com/user-attachments/assets/731f2ab2-c82d-42b8-be91-bf5c7662841a" /> **Інтерактивний дашборд:** [Переглянути в Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/Commercial_Analytics/Dashboard1)
+**Інтерактивний дашборд:** [Переглянути в Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/Commercial_Analytics/Dashboard1)
 
 ### HR Workforce & Salary Analysis
+
+<img width="1799" height="1011" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c030241e-f9b6-4ee1-8529-6f63f92d9933" />
+
 ### Key Analytical Findings
 The analysis of 156 active employees revealed five key trends in workforce structure and compensation:
 1. **Payroll structure and salary distribution:** The total monthly payroll amounts to UAH 7.92 million. The average salary (UAH 51.45K) is approximately 14% higher than the median (UAH 45K), indicating that a relatively small number of higher-paid employees raise the overall average.
@@ -125,10 +130,12 @@ The analysis of 156 active employees revealed five key trends in workforce struc
 5. **Тривалість роботи в компанії:** Середній стаж активних співробітників становить 5,5 років. Це свідчить про наявність у компанії досвідченої команди зі значною тривалістю роботи.
 
 **Загальний висновок:** На структуру оплати праці компанії найбільше впливають спеціалізація працівників і склад команд у різних департаментах та локаціях. Вища середня зарплата в Одесі пояснюється концентрацією високооплачуваних технічних посад, а не обов'язково вищим рівнем оплати праці через саму локацію. Відсутність чіткої залежності між стажем і зарплатою також свідчить, що тривалість роботи в компанії не є головним чинником формування компенсації.
-<img width="1799" height="1011" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c030241e-f9b6-4ee1-8529-6f63f92d9933" />
+
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/HRWorkforceSalaryAnalysis/Dashboard1)
 
 ### University Admissions in Ukraine: Trends and Structure (2015–2026)
+
+<img width="1672" height="941" alt="Ukraińska edukacja w danych" src="https://github.com/user-attachments/assets/e576f132-ff5a-4335-9e17-a8d9a515208d" />
 
 **Python | Pandas | Data Analysis | Data Visualization | Jupyter Notebook**
 
@@ -155,6 +162,8 @@ An analytical study of enrollment trends and structural changes in Ukrainian hig
 3. **Зміна форм навчання:** Зарахування на заочну форму скоротилися на 38,02%, на вечірню — на 50,43%, тоді як денна форма зросла на 2,54% і охоплювала 78,5% вступників. Студенти дистанційного навчання формально зараховуються на денну форму.
 4. **Географічний перерозподіл вступу в умовах війни та вимушеної міграції:** Повномасштабна війна змінила географію вступу: у прифронтових та східних регіонах відбулося значне скорочення зарахувань. У Харківській області їхня кількість зменшилася з 61 307 до 43 689, тоді як західні області посилили свою роль як освітні центри для внутрішньо переміщених вступників. Львівська область досягла 49 523 зарахувань і посіла друге місце після Києва. Тернопільська область стала лідером за середньою кількістю студентів на один заклад — близько 608. Масовий виїзд молоді за кордон також вплинув на загальне скорочення набору.
 5. **Зміна популярності спеціальностей:** Зарахування на «Право» та «Облік і оподаткування» скоротилися на 55,3% і 50,2% відповідно. Водночас значне зростання продемонстрували «Психологія» (+232,6%), «Комп'ютерні науки» (+173,7%), «Менеджмент» (+109,5%), «Медсестринство» (+65,1%), «Електроенергетика» (+22,5%) та «Будівництво» (+21,2%).
+
+
 
 **[Переглянути проєкт на GitHub](https://github.com/galynamakarovadata-png/ukraine-actual-admissions-structure-2015-2026)**
 **Опублікована стаття:** [Читати на Observer.in.ua](https://observer.in.ua)
