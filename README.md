@@ -92,7 +92,7 @@ Based on the sales data analysis (total annual revenue of $1,736,560), five key 
 5. **Customer Activity by Day of the Week:** Demand is distributed fairly evenly across the week (ranging from 10,844 to 11,790 units per day), with peak unit sales occurring on weekdays: Wednesday (11,790 units), Friday (11,668 units), and Monday (11,646 units). Customer activity dips slightly over the weekend on Sunday (10,998 units) and Saturday (10,844 units).
 **Conclusion & Recommendations:** The company's business model relies on a balance between two distinct category roles. Category 2 serves as the primary revenue driver due to its higher average price ($35.02), whereas Category 1 generates the core transaction volume in units at an accessible price point ($15.00). To drive further growth, the business should ensure uninterrupted inventory of Category 2 products ahead of peak months (January, September) and on Fridays, maintain steady stock levels of high-volume Product A and Product B on weekdays, and introduce targeted weekend promotions to boost Saturday and Sunday sales.
 
-* **Interactive Dashboard:** [View on Tableau Public](https://tableau.com)
+ **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/Commercial_Analytics/Dashboard1)
 
 ### Аналітичні висновки
 На основі аналізу даних про продажі (загальний річний виторг — $1 736 560) можна виділити п'ять основних тенденцій:
@@ -103,11 +103,8 @@ Based on the sales data analysis (total annual revenue of $1,736,560), five key 
 5. **Активність покупців за днями тижня:** попит розподілений рівномірно протягом тижня (від 10 844 до 11 790 од. на день), але пікові значення припадають на будні: середу (11 790 од.), п'ятницю (11 668 од.) та понеділок (11 646 од.). У вихідні дні активність знижується — неділя (10 998 од.) та субота (10 844 од.).
 **Загальний висновок та рекомендації:** бізнес-модель компанії спирається на баланс двох різних за роллю категорій. Category 2 є головним генератором грошової виручки завдяки високій середній ціні ($35.02), тоді як Category 1 забезпечує основний потік транзакцій та обсяг продажів у штуках завдяки доступній ціні ($15.00). Для подальшого зростання варто підтримувати безперебійну наявність товарів Category 2 перед піковими місяцями (січень, вересень) та в п'ятницю, контролювати складські залишки масових Product A і B у будні дні, а також стимулювати попит у вихідні (суботу й неділю) за допомогою спеціальних пропозицій для постійних клієнтів.
 
-<img width="1603" height="857" alt="Zrzut ekranu 2026-12-19 151835" src="https://github.com/user-attachments/assets/731f2ab2-c82d-42b8-be91-bf5c7662841a" />
-* **Інтерактивний дашборд:** [Переглянути в Tableau Public](https://tableau.com)
+<img width="1603" height="857" alt="Zrzut ekranu 2026-12-19 151835" src="https://github.com/user-attachments/assets/731f2ab2-c82d-42b8-be91-bf5c7662841a" /> **Інтерактивний дашборд:** [Переглянути в Tableau Public](https://public.tableau.com/app/profile/galyna.makarova/viz/Commercial_Analytics/Dashboard1)
 
-
- 
 ### HR Workforce & Salary Analysis
 ### Key Analytical Findings
 The analysis of 156 active employees revealed five key trends in workforce structure and compensation:
